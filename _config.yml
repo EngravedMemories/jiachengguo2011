@@ -24,7 +24,7 @@ author:
   # Biographic information
   avatar           : "photo.png"
   name             : "Jiacheng Guo"
-  pronouns         : "He/Him"  
+  pronouns         : # "He/Him"  
   bio              : "Ph.D. in Computer Science"
   location         : "Qingdao, China"
   employer         : "Drake University"
