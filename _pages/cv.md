@@ -11,37 +11,33 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Computer Science, Cleveland State University, In Progress
+* Ph.D in Computer Science, Cleveland State University, 2026
 * M.S. in Geographic Information Systems (GIS), The Hong Kong Polytechnic University, 2023
 * B.E. in Geomatics, Shandong University of Science and Technology, 2021
 
 Working experience
 ======
-* Spring 2024: I am hungry now, I will continue adding information afterwards...
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Spring 2027 - : Associate Professor of Practice
+  * Drake University -- Qingdao University United College
+  * Instruct multiple undergraduate Computer Science major core courses.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Fall 2026: Research Assistant Professor
+  * Cleveland State University
+  * Supervisor: Professor [Tianyun Zhang](https://sites.google.com/view/tianyun-zhang)
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Summer 2025: Research Assistant
+  * University of Wisconsin-Madison
+  * Supervisor: Professor [Xiaopeng (Shaw) Li](https://catslab.engr.wisc.edu/staff/xiaopengli/)
+
+* Spring 2023 - Spring 2026: Research Assistant
+  * Cleveland State University
+  * Supervisor: Professor [Tianyun Zhang](https://sites.google.com/view/tianyun-zhang)
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Programming Languages:** Python, R, Java, C, C++, MATLAB
 
-Publications
+Publications (TBD. See Google Scholar)
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
@@ -61,4 +57,45 @@ Teaching
   
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Reviewer for 20+ peer-reviewed journals, including:
+  * Green Energy and Intelligent Transportation (IF=21.5)
+  * Information Fusion (IF=17.4)
+  * IEEE Transactions on Intelligent Vehicles (IF=14.3)
+  * Reliability Engineering \& System Safety (IF=13.7)
+  * Expert Systems with Applications (IF=9.4)
+  * Transportation Research Part E: Logistics and Transportation Review (IF=9.3)
+  * Pattern Recognition (IF=9.1)
+  * Engineering Applications of Artificial Intelligence (IF=9.0)
+  * Materials \& Design (IF=8.2)
+  * Information Processing and Management (IF=8.1)
+  * Knowledge-based Systems (IF=8.0)
+  * Artificial Intelligence in Medicine (IF=7.8)
+  * Applied Soft Computing (IF=7.8)
+  * Applied Geography (IF=7.4)
+  * Neural Networks (IF=7.2)
+  * Internet of Things (IF=7.1)
+  * Neurocomputing (IF=6.7)
+  * Cleaner Logistics and Supply Chain (IF=6.6)
+  * IEEE Intelligent Transportation Systems Magazine (IF=5.5)
+  * Ad Hoc Networks (IF=5.4)
+  * Journal of Systems Architecture (IF=5.3)
+  * Artificial Intelligence (IF=4.7)
+  * IEEE Open Journal of Intelligent Transportation Systems (IF=4.6)
+  * Scientific Reports (IF=3.9)
+  * Array (IF=3.8)
+  * Chemometrics and Intelligent Laboratory Systems (IF=3.8)
+  * Infrared Physics and Technology (IF=3.8)
+  * Applied Intelligence (IF=3.5)
+  * Social Sciences and Humanities Open
+  * Karbala International Journal of Modern Science
+
+* Reviewer for popular conferences, including:
+  * AAAI 2027, 2026
+  * ACMMM 2027
+  * MMM 2027
+  * ICCD 2026
+  * Transportation Research Board Annual Meeting
+  
+* A Member of Qingdao Municipal Public Transportation Passenger Committee (1st session) (首届青岛市城市公共交通乘客委员会委员), 12/01/2020-11/30/2023
+
+
