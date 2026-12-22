@@ -4,7 +4,7 @@ collection: teaching
 type: "Graduate level course"
 permalink: /teaching/2025-Fall-teaching-1
 venue: "CSU, Department of Computer Science"
-date: Fall 2025
+date: 2025-08-25
 location: "Cleveland, USA"
 ---
 
