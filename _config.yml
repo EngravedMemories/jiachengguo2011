@@ -24,19 +24,19 @@ author:
   # Biographic information
   avatar           : "photo.png"
   name             : "Jiacheng Guo"
-  pronouns         : # example: "she/her"  
-  bio              : "Ph.D candidate & Research Assistant in CSU"
+  pronouns         : "He/Him"  
+  bio              : "Ph.D in Computer Science"
   location         : "Cleveland"
   employer         : "Cleveland State University"
   url              : # URL
-  email            : "j.guo58@vikes.csuohio.edu" 
+  email            : "j.guo58@csuohio.edu" 
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=pF0qH2IAAAAJ"
   openreview       : "https://openreview.net/profile?id=~Jiacheng_Guo5"
-  orcid            : # URL
+  orcid            : "https://orcid.org/my-orcid?orcid=0009-0006-8508-9949"
   semantic         : # URL
   pubmed           : # URL
   researchgate     : # URL
