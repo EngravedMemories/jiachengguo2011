@@ -1,5 +1,5 @@
 ---
-title: "CIS666 Artificial Intelligence"
+title: "CIS666 Artificial Intelligence (Spring 2026)"
 collection: teaching
 type: "Graduate level course (Teaching Assistant)"
 permalink: /teaching/Spring-2026-CIS666
