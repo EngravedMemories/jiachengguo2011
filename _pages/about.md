@@ -36,7 +36,7 @@ I received my Ph.D. in Computer Science at Cleveland State University under the 
 ## Education
 
  - Doctor of Philosophy, [Washkewicz College of Engineering](https://engineering.csuohio.edu/), [Cleveland State University](https://www.csuohio.edu/), Cleveland, USA, 2023 -- 2026
- - Master's Degree, [Department of Land Surveying and Geospatial Science (LSGI)](https://www.polyu.edu.hk/lsgs/), [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/), Hong Kong SAR, China, 2021 -- 2022
+ - Master's Degree, [Department of Land Surveying and Geospatial Science (LSGS)](https://www.polyu.edu.hk/lsgs/), [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/), Hong Kong SAR, China, 2021 -- 2022
  - Bachelor's Degree, [Department of Geodesy and Geomatics](https://gc.sdust.edu.cn/), [Shandong University of Science and Technology](https://www.sdust.edu.cn/), Qingdao, China, 2017 -- 2021
 
 ## Contact Information
