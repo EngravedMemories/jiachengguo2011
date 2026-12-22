@@ -1,7 +1,7 @@
 ---
 title: "CIS666 Artificial Intelligence"
 collection: teaching
-type: "Graduate level course"
+type: "Graduate level course (Teaching Assistant)"
 permalink: /teaching/Spring-2026-CIS666
 venue: "Department of Computer Science, CSU"
 date: 2026-01-11
