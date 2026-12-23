@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-Name: Jiacheng (Jerry) GUO
+Name: Jiacheng (Jerry) Guo
 
 ## Biography
 
-I received my Ph.D. in Computer Science at Cleveland State University under the supervision of [Prof. Tianyun ZHANG](https://sites.google.com/view/tianyun-zhang) and [Prof. Hongkai YU](https://pail.eecs.utk.edu/me.html).
+I received my Ph.D. in Computer Science at Cleveland State University under the supervision of [Prof. Tianyun Zhang](https://sites.google.com/view/tianyun-zhang) and [Prof. Hongkai Yu](https://pail.eecs.utk.edu/me.html).
 
 ## Research Interests
 
@@ -28,7 +28,7 @@ I received my Ph.D. in Computer Science at Cleveland State University under the 
 
 ## Working Appointments
 
- - Associate Professor of Practice (Incoming), Drake-QDU United College, Qingdao, China, 2027.2-
+ - Associate Professor of Practice (Incoming), [Drake](https://www.drake.edu/degree-programs/transnational/china)-[QDU](https://drake.qdu.edu.cn/) United College, Qingdao, China, 2027.2-
  - Research Assistant Professor, Cleveland State University, Cleveland, USA, 2026.8-2027.1
  - Research Assistant, University of Wisconsin-Madison, Madison, USA, 2025.5-2025.8
  - Research/Teaching Assistant, Cleveland State University, Cleveland, USA, 2023.1-2026.5
