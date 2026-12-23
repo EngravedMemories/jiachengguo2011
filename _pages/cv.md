@@ -25,8 +25,8 @@ Working experience
   * Cleveland State University
   * Supervisor: Professor [Tianyun Zhang](https://sites.google.com/view/tianyun-zhang)
 
-* Summer 2025: Research Assistant
-  * University of Wisconsin-Madison
+* Summer 2025 \& Summer 2026: Research Assistant
+  * [CATS Lab](https://catslab.engr.wisc.edu/), University of Wisconsin-Madison
   * Supervisor: Professor [Xiaopeng (Shaw) Li](https://catslab.engr.wisc.edu/staff/xiaopengli/)
 
 * Spring 2023 - Spring 2026: Research Assistant
