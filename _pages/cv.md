@@ -11,9 +11,9 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Computer Science, Cleveland State University, 2026
-* M.S. in Geographic Information Systems (GIS), The Hong Kong Polytechnic University, 2023
-* B.E. in Geomatics, Shandong University of Science and Technology, 2021
+* Ph.D in Computer Science, Cleveland State University, Cleveland, OH, USA, 2026
+* M.Sc. in Geographic Information Systems (GIS), The Hong Kong Polytechnic University, HKSAR, China, 2023
+* B.E. in Geomatics, Shandong University of Science and Technology, Qingdao, China, 2021
 
 Working experience
 ======
@@ -31,13 +31,13 @@ Working experience
 
 * Spring 2023 - Spring 2026: Research Assistant
   * Cleveland State University
-  * Supervisor: Professor [Tianyun Zhang](https://sites.google.com/view/tianyun-zhang)
+  * Supervisor: Professor [Tianyun Zhang](https://sites.google.com/view/tianyun-zhang) and Professor [Hongkai Yu](https://pail.eecs.utk.edu/me.html)
   
 Skills
 ======
 * **Programming Languages:** Python, R, Java, C, C++, MATLAB
 
-Publications (TBD. See Google Scholar)
+Publications (See [Google Scholar](https://scholar.google.com/citations?user=pF0qH2IAAAAJ))
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
