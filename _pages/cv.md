@@ -57,11 +57,12 @@ Teaching
   
 Service and leadership
 ======
-* Reviewer for 20+ peer-reviewed journals, including:
+* Reviewer for 30+ peer-reviewed journals, including:
   * Green Energy and Intelligent Transportation (IF=21.5)
   * Information Fusion (IF=17.4)
   * IEEE Transactions on Intelligent Vehicles (IF=14.3)
   * Reliability Engineering \& System Safety (IF=13.7)
+  * Journal of Traffic and Transportation Engineering (IF=9.6)
   * Expert Systems with Applications (IF=9.4)
   * Transportation Research Part E: Logistics and Transportation Review (IF=9.3)
   * Pattern Recognition (IF=9.1)
@@ -88,6 +89,7 @@ Service and leadership
   * Applied Intelligence (IF=3.5)
   * Social Sciences and Humanities Open
   * Karbala International Journal of Modern Science
+  * Sustainable Cities and Society: Advances
 
 * Reviewer for popular conferences, including:
   * AAAI 2027, 2026
